@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f3fb;
+    font-family: Arial, sans-serif;
+    color: #252640;
+}
+
+/* Navbar */
+.navbar {
+    background: #191d38;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #252b50, #7168bb);
+    color: white;
+    padding: 55px 15px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #e5e4f5;
+    font-size: 16px;
+}
+
+/* Main content */
+.main-container {
+    margin-top: 35px;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.custom-card,
+.result-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(30, 30, 70, 0.08);
+    height: 100%;
+}
+
+.custom-card h3,
+.result-card h3 {
+    color: #393765;
+    font-weight: bold;
+}
+
+/* Form */
+.form-label {
+    font-weight: 600;
+    color: #41415c;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 9px;
+    border: 1px solid #deddef;
+}
+
+.form-control:focus {
+    border-color: #7770c9;
+    box-shadow: 0 0 0 3px rgba(119, 112, 201, 0.12);
+}
+
+/* Prediction button */
+.predict-btn {
+    background: #6d65bb;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+}
+
+.predict-btn:hover {
+    background: #514a9c;
+    color: white;
+}
+
+/* Result section */
+.result-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.score-display {
+    font-size: 42px;
+    font-weight: bold;
+    color: #6d65bb;
+    margin-top: 25px;
+}
+
+.result-message {
+    color: #66647d;
+}
+
+/* Footer */
+footer {
+    color: #85839c;
+    font-size: 13px;
+    padding-bottom: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+}
